@@ -42,4 +42,3 @@ A monitoring stack is deployed using Docker Compose:
 ### 3. Telegram Notifications (Firing & Resolved)
 ![Telegram Firing](screenshots/tg%20firing%20message.png)
 ![Telegram Resolved](screenshots/tg%20resolve%20message.png)
-![Telegram Resolved](screenshots/tg%20resolve%20message.png)
