@@ -42,4 +42,3 @@
 ### 3. Уведомления в Telegram (Авария и Восстановление)
 ![Telegram](screenshots/tg%20firing%20message.png)
 ![Telegram](screenshots/tg%20resolve%20message.png)
-![Telegram Resolved](screenshots/tg%20resolve%20message.png)
